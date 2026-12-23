@@ -1,4 +1,4 @@
-<img src="https://res.cloudinary.com/dj7m1xod7/image/upload/v1753058206/45BB103D-3525-4AF2-ADBE-182D7F31B11D_jqta1i.png" width="100%" alt="Görkem Gözen" />
+<a href="https://gorkemgozen.com"><img src="./assets/profile-banner.png" width="100%" alt="Görkem Gözen — Full-stack web developer, UI/UX designer" /></a>
 
 <h2 align="center">Merhaba, ben Görkem!</h2>
 <p align="center">Web Developer &amp; UI/UX Designer</p>
