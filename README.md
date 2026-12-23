@@ -18,9 +18,10 @@ Web uygulamaları ve etkileşimli arayüzler geliştiriyorum. Projelerimi tasar�
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,vue,tailwind,vite" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue.js, Tailwind CSS, Vite" />
+  <img src="./assets/icons/reactrouter.svg" width="48" height="48" alt="React Router" title="React Router" />
+  <img src="./assets/icons/gsap.svg" width="48" height="48" alt="GSAP" title="GSAP" />
+  <img src="./assets/icons/motion.png" width="48" height="48" alt="Motion / Framer Motion" title="Motion / Framer Motion" />
 </div>
-
-React Router · GSAP · Framer Motion · Motion · responsive UI/UX
 
 **Backend & Database**
 
@@ -28,15 +29,12 @@ React Router · GSAP · Framer Motion · Motion · responsive UI/UX
   <img src="https://skillicons.dev/icons?i=nodejs,python,php,mysql" alt="Node.js, Python, PHP, MySQL" />
 </div>
 
-Next.js API routes · REST API · MySQL
-
 **Deployment & Infrastructure**
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=cloudflare,vercel,git,github" alt="Cloudflare, Vercel, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=cloudflare,vercel,git,github" alt="Cloudflare Workers, Pages and Turnstile, Vercel, Git, GitHub" />
+  <img src="./assets/icons/resend.svg" width="48" height="48" alt="Resend" title="Resend" />
 </div>
-
-Cloudflare Workers &amp; Pages · Turnstile · Resend · Git tabanlı otomatik dağıtım
 
 ---
 
